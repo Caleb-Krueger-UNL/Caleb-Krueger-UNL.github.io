@@ -196,7 +196,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p>Ever since the introduction of NIL, every offseason in college football feels like a high-stakes auction. Coaches chase proven production, fan bases track portal rankings like recruiting classes, and big names arrive on campus with massive expectations on them. When a quarterback puts his name in the portal, the assumption usually is they want a new system, a fresh start, a higher star rating, or a bigger paycheck. For one reason or another they transfer, and automatically assume their performance will reach a new level.&nbsp;</p>
-<p>Looking back at the top 15 qualifying quarterbacks from the 2025 transfer portal, that assumption sometimes faces a harsh reality. Using data from Sports Reference and 247Sports, I filtered for quarterbacks who actually played meaningful snaps rather than brief end-of-game appearances, then tracked how those 15 passers performed in 2024 compared to 2025, and whether portal hype actually translated into better play once they got to their new schools. I stuck with completed full-season numbers from 2024 and 2025 rather than mixing in 2026 stats, since the 2026 season is still underway and partial-season numbers wouldn’t be a fair comparison.&nbsp;</p>
+<p>Looking back at the top 15 qualifying quarterbacks from the 2025 transfer portal, that assumption sometimes faces a harsh reality. Using data from Sports Reference and 247Sports, I focused on the highest-rated 2025 portal quarterbacks who met the criteria of having at least 14 pass attempts per game in both the 2024 and 2025 season. Doing this weeded out backups and brief appearances, letting me see how they performed before and after changing schools. I stuck with completed full-season numbers from 2024 and 2025 rather than mixing in 2026 stats, since the 2026 season is still underway and partial-season numbers wouldn’t be a fair comparison.&nbsp;</p>
 <p>The quickest way to cut through the offseason noise is to look at what happened on the field before and after the moves. In the chart below, each quarterback’s 2024 passer efficiency rating (red) connects to his 2025 rating (green), ordered from the biggest jump at the top to the biggest drop at the bottom.&nbsp;</p>
 <div class="cell">
 <details class="code-fold">
@@ -255,7 +255,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>    <span class="at">axis.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">8</span>),</span>
 <span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a>    <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>(),</span>
 <span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a>    <span class="at">plot.title.position =</span> <span class="st">"plot"</span>, </span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggsave</span>(<span class="st">"image.png"</span>)</span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>    <span class="fu">ggsave</span>(<span class="st">"image.png"</span>)</span>
 <span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
@@ -335,8 +335,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>The trend line tells a pretty clear story: portal ratings had almost no meaningful link to how efficiently these quarterbacks played in 2025 (p-value of 0.678, adjusted R-squared of -0.062). High marks in the portal didn’t reliably separate the passers who thrived from the ones who struggled.&nbsp;</p>
-<p>Two names stood out immediately on either side of the story. Fernando Mendoza (in red) didn’t just perform better at Indiana—he turned a transfer move into a historic run that ended with him winning the Heisman Trophy and helping Indiana win the national championship. On the flip side, Nico Iamaleava (in blue) carried one of the highest portal ratings in the group after leaving Tennessee for UCLA, yet his 2025 passer efficiency sat well below the mark you would expect with all the hype around his move.&nbsp;</p>
-<p>Passer efficiency gives you the big picture, but box-score numbers help show what those swings looked like across a full season. This table sorts all 15 quarterbacks by their year-over-year efficiency change, alongside their 2024 and 2025 schools and their 2025 passing yards, touchdowns, and interceptions.&nbsp;</p>
+<p>Two names stood out immediately on either side of the story. Fernando Mendoza (in red) didn’t just perform better at Indiana, he turned a transfer move into a historic run that ended with him winning the Heisman Trophy and helping Indiana win the national championship. On the flip side, Nico Iamaleava (in blue) carried one of the highest portal ratings in the group after leaving Tennessee for UCLA, yet his 2025 passer efficiency sat well below the mark you would expect with all the hype around his move.&nbsp;</p>
+<p>Passer efficiency gives you the big picture, but box-score numbers help show what those swings looked like across a full season. This table sorts all 15 quarterbacks by their year-over-year efficiency change, alongside their 2024 and 2025 schools and their 2025 passing yards, touchdowns, and interceptions.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -357,7 +357,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
 <span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_header</span>(</span>
 <span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Most top transfer quarterbacks took a step back in 2025"</span>,</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">"A fresh start rarely paid off—just five of the top 15 qualifying portal quarterbacks posted a higher efficiency rating in 2025."</span></span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>    <span class="at">subtitle =</span> <span class="st">"A fresh start rarely paid off, as just five of the top 15 qualifying portal quarterbacks posted a higher efficiency rating in 2025."</span></span>
 <span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
 <span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tab_style</span>(</span>
 <span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">style =</span> <span class="fu">cell_text</span>(<span class="at">color =</span> <span class="st">"black"</span>, <span class="at">weight =</span> <span class="st">"bold"</span>, <span class="at">align =</span> <span class="st">"left"</span>),</span>
@@ -863,7 +863,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <td colspan="7" class="gt_heading gt_title gt_font_normal" style="text-align: left; color: #000000; font-weight: bold;">Most top transfer quarterbacks took a step back in 2025</td>
 </tr>
 <tr class="gt_heading even">
-<td colspan="7" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style="text-align: left; color: #000000;">A fresh start rarely paid off—just five of the top 15 qualifying portal quarterbacks posted a higher efficiency rating in 2025.</td>
+<td colspan="7" class="gt_heading gt_subtitle gt_font_normal gt_bottom_border" style="text-align: left; color: #000000;">A fresh start rarely paid off, as just five of the top 15 qualifying portal quarterbacks posted a higher efficiency rating in 2025.</td>
 </tr>
 <tr class="gt_col_headings header">
 <th id="player" class="gt_col_heading gt_columns_bottom_border gt_left" data-quarto-table-cell-role="th" style="border-bottom-width: 3px; border-bottom-style: solid; border-bottom-color: #000000; font-size: 12; font-weight: bold" scope="col">Quarterback</th>
@@ -1022,8 +1022,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
-<p>Only five of the 15 qualifying portal quarterbacks had a higher passer efficiency rating in 2025 than they had the year before. Mendoza led the improvers with 3,535 passing yards, 41 touchdowns, and just 6 interceptions on his way to a +38.3 efficiency jump, a Heisman Trophy winner, and eventually becoming the No.1 overall pick in the 2026 NFL Draft. Other quarterbacks like Conner Weigman (+30.7), Devon Dampier (+25.2), and Carson Beck (+11.7; 3,813 yards, 30 TDs, 12 INTs at Miami before hearing his name called by the Cardinals in the 2026 NFL Draft) also turned their moves into big seasons. Meanwhile, the majority of the list, including high-profile transfers like Nico Iamaleava (-21.8) and John Mateer (-34.7) saw their efficiency dip after switching teams, leaving them questioning their decisions.&nbsp;</p>
-<p>None of this means the transfer portal doesn’t matter or that talented quarterbacks can’t revitalize their careers or play their way into the NFL Draft. It just means that a big portal rating or a big announcement isn’t a finished product. Fit, supporting cast, play-calling, and adjusting to a new level of competition all play huge roles, and with two-thirds of these top transfers taking a step back in efficiency, there are plenty of reminders to look closer before buying into the hype.&nbsp;</p>
+<p>Only five of the 15 qualifying portal quarterbacks had a higher passer efficiency rating in 2025 than they had the year before. Mendoza led the improvers with 3,535 passing yards, 41 touchdowns, and just 6 interceptions on his way to a +38.3 efficiency jump, a Heisman Trophy, and eventually becoming the No.&nbsp;1 overall pick in the 2026 NFL Draft. Other quarterbacks like Conner Weigman (+30.7), Devon Dampier (+25.2), and Carson Beck (+11.7) also turned their moves into big seasons, with Beck throwing for 3,813 yards and 30 TDs at Miami before getting drafted by the Cardinals in the 2026 NFL Draft. Meanwhile, the majority of the list, including high-profile transfers like Nico Iamaleava (-21.8) and John Mateer (-34.7), saw their efficiency dip after switching teams, leaving them questioning their decisions.&nbsp;</p>
+<p>None of this means the transfer portal doesn’t matter or that talented quarterbacks can’t revitalize their careers or play their way into the NFL Draft. It just means that a big portal rating or a big announcement isn’t a finished product. Fit, supporting cast, play-calling, and adjusting to a new level of competition all play huge roles, and with two-thirds of these top transfers taking a step back in efficiency, there are plenty of reminders to look closer before buying into the hype.</p>
 
 
 
